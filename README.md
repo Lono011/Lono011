@@ -20,6 +20,9 @@
 
 ## Технологии
 
-**Интерфейсы** · TypeScript, React, Next.js  
-**Telegram-боты** · Python, aiogram  
+**Языки** · C#, C++, Java, Python, JavaScript, TypeScript, SQL  
+**Веб** · HTML, CSS, React, Next.js  
+**Telegram-боты** · aiogram  
 **Базы данных** · PostgreSQL, SQLite
+
+Ещё я делал игры на C#.

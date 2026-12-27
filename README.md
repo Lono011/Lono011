@@ -20,7 +20,7 @@
 
 ## Технологии
 
-**Языки** · JavaScript, TypeScript, Python, C#, C++, SQL  
+**Языки** · JavaScript, TypeScript, Python, C#, SQL  
 **Веб** · HTML, CSS, React, Next.js  
 **Telegram-боты** · aiogram  
 **Базы данных** · PostgreSQL, SQLite

@@ -1,16 +1,25 @@
-## Hi there 👋
+[![Lono — Web Developer](banner.png)](https://lono011.github.io/)
 
-<!--
-**Lono011/Lono011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Lono · Веб-разработчик
 
-Here are some ideas to get you started:
+Делаю сайты, панели управления и Telegram-ботов. Люблю интерфейсы, в которых легко разобраться и с телефона, и с компьютера.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Открыть портфолио ↗](https://lono011.github.io/)** · [Telegram](https://t.me/ll6901) · [Почта](mailto:lono011@yandex.ru)
+
+## [Своё место](https://t.me/rest1105bot) · Telegram-бот для лаундж-бара
+
+[![Своё место — обложка бота](svoe-mesto.png)](https://t.me/rest1105bot)
+
+Сам разработал и запустил бота с нуля. Продумал сценарии для гостей и администраторов, сделал аватар и обложку.
+
+Гость выбирает дату, время и число гостей, смотрит меню и отправляет заявку. Администратор подтверждает бронь в Telegram. За два часа до визита бот присылает напоминание. В расписании учтена работа бара после полуночи.
+
+**Python · aiogram · SQLite**　[Открыть бота](https://t.me/rest1105bot) · [Подробнее на сайте](https://lono011.github.io/projects.html#svoe-mesto)
+
+### Другие проекты
+
+| Проект | Что внутри |
+| --- | --- |
+| [BookingPro](https://github.com/Lono011/BookingPro) | Онлайн-запись на услуги и управление бронированиями |
+| [ПРОЕКТ](https://projecteventagency.ru/) | Командная работа над сайтом event-агентства |
+| [CRM](https://lono011.github.io/projects.html#crm) | Панель управления с тёмным интерфейсом |
